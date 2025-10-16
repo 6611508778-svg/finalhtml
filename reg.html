@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียนอบรม - Generative AI for Educator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <img src="Logo-CRU-300x300.jpg" alt="Logo CRU" class="logo-nav"> <ul>
+                    <li><a href="index.html">หน้าหลัก</a></li>
+                    <li><a href="schedule.html">กำหนดการ</a></li>
+                    <li><a href="reg.html">ลงทะเบียนอบรม</a></li>
+                    <li><a href="payment.html">การชำระเงิน</a></li>
+                    <li><a href="contact.html">ติดต่อ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>ลงทะเบียนอบรมเชิงปฏิบัติการ</h1>
+        <h2>เรื่อง: Generative AI for Educator</h2>
+        <p>กรุณากรอกข้อมูลด้านล่างให้ครบถ้วนเพื่อลงทะเบียน</p>
+
+        <form action="thankyou.html" method="get">
+            <label for="fullName">ชื่อ-นามสกุล:</label>
+            <input type="text" id="fullName" name="fullName" placeholder="ชื่อ - นามสกุล" required>
+
+            <label for="email">อีเมล:</label>
+            <input type="email" id="email" name="email" placeholder="exam@email.com" required>
+
+            <label for="phone">เบอร์โทรศัพท์:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="0XX-XXX-XXXX" required>
+
+            <label for="status">สถานะ/สังกัด:</label>
+            <select id="status" name="status" required>
+                <option value="">-- กรุณาเลือก --</option>
+                <option value="teacher">ครู/อาจารย์</option>
+                <option value="staff">บุคลากรทางการศึกษา</option>
+                <option value="student">นักศึกษา</option>
+                <option value="other">อื่นๆ</option>
+            </select>
+
+            <label for="expectation">สิ่งที่คาดหวังจากการอบรม:</label>
+            <textarea id="expectation" name="expectation" rows="5"></textarea>
+
+            <button type="submit">ลงทะเบียน</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 สำนักวิทยบริการและเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏจันทรเกษม</p>
+    </footer>
+</body>
+</html>

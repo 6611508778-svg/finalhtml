@@ -1,0 +1,143 @@
+/* General Body Styles */
+body {
+    font-family: 'Sarabun', sans-serif; /* แนะนำให้ใช้ฟอนต์ที่อ่านง่าย */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Container to center content */
+.container {
+    width: 80%;
+    max-width: 960px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px;
+
+}
+
+
+/* Header and Logo */
+header {
+    background: #fff;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    /* --- เพิ่มโค้ด 3 บรรทัดนี้เข้าไป --- */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header img.logo {
+    max-width: 150px; /* ปรับขนาดโลโก้ */
+    margin-bottom: 15px;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex; /* 1. สั่งให้ nav ใช้ Flexbox */
+    align-items: center; /* 2. จัดให้โลโก้และเมนูอยู่กึ่งกลางแนวตั้ง */
+    background-color: #333; /* 3. ย้ายสีพื้นหลังมาไว้ที่ nav */
+    border-radius: 8px; /* ทำให้ขอบมนสวยงาม (ถ้าต้องการ) */
+}
+.logo-nav {
+    height: 40px; /* 4. กำหนดความสูงของโลโก้ให้พอดีกับแถบเมนู */
+    width: auto; /* รักษาสัดส่วนภาพ */
+    margin: 5px 20px; /* สร้างระยะห่าง ซ้าย-ขวา */
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    display: flex; /* ใช้ Flexbox เพื่อจัดเรียง */
+    justify-content: center; /* จัดให้อยู่กึ่งกลาง */
+}
+
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s; /* เพิ่ม Animation */
+}
+
+nav li a:hover, nav li a.active {
+    background-color: #555;
+}
+
+/* Main Content Area */
+main {
+    background: #fff;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    color: #0056b3; /* สีหลักของธีม */
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* ระยะห่างระหว่างฟิลด์ */
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="number"],
+form input[type="datetime-local"],
+form input[type="file"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* ป้องกัน padding ทำให้ขนาดเกิน */
+}
+
+form button {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #004494;
+}
+
+/* Contact Info Styles */
+.contact-info {
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #777;
+    background-color: #e9e9e9;
+}
